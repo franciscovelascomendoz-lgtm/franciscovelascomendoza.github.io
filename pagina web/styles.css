@@ -1,0 +1,109 @@
+/* Configuración Global y Tipografía */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background-color: #f8f9fa; /* Fondo muy claro */
+    color: #343a40; /* Color de texto oscuro */
+}
+
+/* Encabezado */
+header {
+    background-color: #4CAF50; /* Verde: Un color que inspira crecimiento y novedad (Tecnología) */
+    color: white;
+    padding: 30px 0;
+    text-align: center;
+    margin-bottom: 25px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+header h1 {
+    margin-bottom: 5px;
+    font-size: 2.5em;
+}
+
+/* Contenedor Principal */
+main {
+    max-width: 1000px;
+    margin: auto;
+    padding: 0 20px;
+}
+
+/* Estilos de las Secciones */
+section {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+section h2 {
+    padding-bottom: 10px;
+    margin-top: 0;
+}
+
+/* Estilos Específicos para Diferenciar */
+.etica-sistemas {
+    border-left: 8px solid #007bff; /* Azul vibrante para Sistemas */
+}
+
+.etica-sistemas h2 {
+    color: #007bff;
+}
+
+.etica-civil {
+    border-left: 8px solid #e91e63; /* Rojo/Rosado para Civil (físico/estructura) */
+}
+
+.etica-civil h2 {
+    color: #e91e63;
+}
+
+/* Listas */
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+ul li {
+    background: #f1f1f1;
+    margin-bottom: 8px;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+/* Estilos para la Tabla de Comparación */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+table thead th {
+    background-color: #343a40; /* Negro para la cabecera */
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+table tbody tr:nth-child(even) {
+    background-color: #f1f1f1; /* Cebra para mejorar legibilidad */
+}
+
+table td {
+    padding: 15px;
+    border: 1px solid #ddd;
+    vertical-align: top;
+}
+
+/* Pie de Página */
+footer {
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 30px;
+    background-color: #343a40;
+    color: white;
+    font-size: 0.9em;
+}
